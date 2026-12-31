@@ -48,7 +48,7 @@ Christ College of Engineering, Irinjalakuda, Thrissur
 **Titan:** Moonfall, Splintered, Petrified, The Six Stones
 
 ## How to run
-Open the link above, or open `The_Battle_Tree.html` in a modern browser. An internet connection is needed to load the libraries and fonts.
+Open the link above in a modern browser. An internet connection is needed to load the libraries and fonts.
 
 ## Built with
 HTML, CSS, JavaScript and Three.js
