@@ -11,7 +11,7 @@ A 3D browser fighting game where Rootman takes on the Cosmic Titan.
 
 Christ College of Engineering, Irinjalakuda, Thrissur
 
-**Play:** https://sharable.link/596hgcjq
+**Play ▶ :** https://sharable.link/596hgcjq
 
 ## Features
 - 10 levels, with faster and more aggressive fights as you progress
