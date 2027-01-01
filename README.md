@@ -6,8 +6,8 @@ A 3D browser fighting game where Rootman takes on the Cosmic Titan.
 
 - Shrish
 - Sanju Baiju
-- Ulrix
 - Nipun PN
+- Ulrix
 
 Christ College of Engineering, Irinjalakuda, Thrissur
 
